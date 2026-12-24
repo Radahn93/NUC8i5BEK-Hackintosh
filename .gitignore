@@ -1,0 +1,7 @@
+.DS_Store
+._*
+
+# Added by tools/fetch-drivers.sh; not redistributed here
+EFI/OC/Kexts/SimpleBCM.kext/
+EFI/OC/Kexts/SimpleHDA.kext/
+EFI/OC/Drivers/HfsPlus.efi
