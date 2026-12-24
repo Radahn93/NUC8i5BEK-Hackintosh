@@ -41,14 +41,14 @@ Tested on macOS 26.7.5 (25G450), December 2026.
 | Graphics acceleration, HDMI 2.0 output | works |
 | CPU and GPU frequency scaling | works, about the same as macOS 15.8.3 on the same machine |
 | Wi-Fi, Bluetooth, AirDrop, Handoff, Sidecar | works |
+| Ethernet, headphone jack, microphone | works |
+| All front and rear USB ports, USB devices on the Type-C port | works |
 | Sleep and wake | works, longest test 9 hours |
 | Thunderbolt 3 hot plug, sleep and cold boot with a device attached | works, tested with a Samsung X5 |
 | Apple Music playback | works, needs SoftKeyFix |
+| Clean installation of macOS 26, upgrade from 15.8.3 | works |
 | Wi-Fi after wake | **has a problem**: shows as connected but has no network for about 10 seconds; now and then it has to be switched off and on |
 | SD card reader | none, removed for the wireless mod |
-| Ethernet, headphone jack, microphone | not tested |
-| The two front USB ports; USB devices on the Type-C port | not tested on macOS 26 |
-| Clean installation of macOS with this EFI | not tested, this machine was upgraded from 15.8.3 |
 
 This EFI was prepared from the one the machine uses every day. **The prepared version itself has not been booted.** See
 [Differences from the original](#differences-from-the-original).
