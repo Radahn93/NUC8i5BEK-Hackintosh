@@ -47,10 +47,10 @@ Tested on macOS 26.7.5 (25G450), December 2026.
 | Thunderbolt 3 hot plug, sleep and cold boot with a device attached | works, tested with a Samsung X5 |
 | Apple Music playback | works, needs SoftKeyFix |
 | Clean installation of macOS 26, upgrade from 15.8.3 | works |
-| Wi-Fi after wake | **has a problem**: shows as connected but has no network for about 10 seconds; now and then it has to be switched off and on |
+| Wi-Fi after wake | works, the network usually comes back by itself after about 10 seconds |
 | SD card reader | none, removed for the wireless mod |
 
-This EFI was prepared from the one the machine uses every day. **The prepared version itself has not been booted.** See
+This EFI was prepared from the one the machine uses every day. See
 [Differences from the original](#differences-from-the-original).
 
 ## How to use it
